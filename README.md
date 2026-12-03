@@ -1,112 +1,177 @@
-<h1 align="center">Hi 👋, I'm Kejana V</h1>
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=KEJANA&label=Profile%20Views&color=0e75b6&style=flat" alt="profile views"/>
-</p>
-Artificial Intelligence & Data Science Engineer | Machine Learning Developer</h3>
+# Hi 👋, I'm Kejana V
 
-<p align="center">
-🚀 Building Intelligent Predictive Systems using Machine Learning & Data Science
-</p>
+### AI & Data Science Developer | Machine Learning | Generative AI
 
----
+\<p align="center">
+&#x20; \<img src="[https://komarev.com/ghpvc/?username=KEJANA&label=Profile%20Views&color=0e75b6&style=flat](https://komarev.com/ghpvc/?username=KEJANA\&label=Profile%20Views\&color=0e75b6\&style=flat)" alt="Profile Views"/>
+\</p>
 
-## 🧠 About Me
-🎓 AI & Data Science Student passionate about Machine Learning and real-world predictive systems.  
-💡 Experienced in developing end-to-end ML applications and deploying them using Streamlit.  
-🚀 Built 15+ Machine Learning Web Apps with real-time prediction interfaces.
+\<p align="center">
+&#x20; Building intelligent systems and solving real-world problems through AI, Machine Learning and Data Science.
+\</p>
 
 ---
 
-## 🛠️ Tech Stack
-<p align="center">
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white"/>
-<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
-<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
-<img src="https://img.shields.io/badge/XGBoost-EC4E20?style=for-the-badge&logo=xgboost&logoColor=white"/>
-<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white"/>
-<img src="https://img.shields.io/badge/Machine%20Learning-000000?style=for-the-badge&logo=tensorflow&logoColor=white"/>
-<img src="https://img.shields.io/badge/Data%20Science-4CAF50?style=for-the-badge"/>
-</p>
+## 👩‍💻 About Me
 
----
-### 🛠️ Tools & Technologies
+I'm a third-year B.Tech student specializing in Artificial Intelligence and Data Science, passionate about building intelligent applications and predictive systems.
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
-![Machine Learning](https://img.shields.io/badge/Machine-Learning-black?style=for-the-badge)
-![Data Science](https://img.shields.io/badge/Data-Science-0A66C2?style=for-the-badge)
-
-# 🚀 Machine Learning Project Portfolio
-
-I have developed and deployed multiple end-to-end Machine Learning web applications using real-world datasets and interactive prediction interfaces.
+- 🤖 Exploring Machine Learning and Generative AI.
+- 🧠 Working on LLM-powered applications and GraphRAG systems.
+- 📊 Interested in data-driven problem solving and predictive analytics.
+- 💻 Developing end-to-end applications using Python and modern AI technologies.
+- 🚀 Continuously learning, experimenting and building practical solutions.
 
 ---
 
-## 🤖 Supervised Learning Projects
-✔️ Wine Quality Classification using XGBoost  
-✔️ Diabetes Risk Prediction using Naive Bayes  
-✔️ Loan Approval Prediction using Decision Tree  
-✔️ Cancer Prediction using Gradient Boosting  
-✔️ Heart Disease Prediction using Random Forest  
-✔️ Air Quality Prediction using Random Forest  
-✔️ Support Vector Machine (SVM) Classification App  
-✔️ Coffee Sales Forecasting using Linear Regression  
+## 🛠️ Technical Skills
+
+**Programming Languages**
+
+- Python
+- Java
+- SQL
+
+**Artificial Intelligence & Data Science**
+
+- Machine Learning
+- Data Analysis
+- Exploratory Data Analysis
+- Feature Engineering
+- Predictive Analytics
+
+**Generative AI**
+
+- Large Language Models (LLMs)
+- Retrieval-Augmented Generation (RAG)
+- GraphRAG
+- Knowledge Graphs
+- LangChain & LangGraph
+
+**Frameworks & Libraries**
+
+- Scikit-learn
+- Pandas
+- NumPy
+- XGBoost
+- Streamlit
+- ChromaDB
+
+**Developer Tools**
+
+- Git & GitHub
+- MySQL
+- Ollama
+- VS Code
+- Jupyter Notebook
 
 ---
 
-## 📊 Unsupervised Learning Projects
-✔️ Customer Segmentation using K-Means Clustering  
-✔️ Wine Clustering using DBSCAN  
-✔️ Hierarchical Clustering Prediction App  
+## 🚀 Featured Projects
+
+### 1. GraphRAG – Intelligent Question Answering
+
+An intelligent question-answering system combining vector-based retrieval with knowledge graphs to improve contextual information retrieval.
+
+- PDF document ingestion and text processing.
+- Embedding generation and vector storage.
+- Entity and relationship extraction.
+- Knowledge graph construction.
+- Hybrid retrieval and evidence-based answering.
+- Local LLM integration using Ollama.
+
+**Tech Stack:** Python, LangGraph, ChromaDB, Ollama, GraphRAG
 
 ---
 
-## 🧪 Model Evaluation & Feature Engineering
-✔️ Cross Validation Based Cancer Prediction  
-✔️ Feature Selection Based Cancer Prediction  
+### 2. Inventory Discrepancy Finder
+
+An intelligent inventory-location discrepancy detection system designed for e-commerce fulfilment operations.
+
+- Analyses inventory scan trails.
+- Identifies potential location discrepancies.
+- Implements probabilistic location ranking.
+- Provides an interactive Streamlit interface.
+- Includes automated testing and evaluation.
+
+**Tech Stack:** Python, Pandas, Streamlit, Pytest
+
+[View Repository](https://github.com/KEJANA/Repository-name-Inventory_Discrepancy_Finder)
 
 ---
 
-## 🌐 Deployed Machine Learning Web Applications
-All projects are deployed as interactive Streamlit apps where users can input data and get real-time predictions.
+### 3. Supply Chain Bottleneck Prediction
+
+An ML-based predictive analytics project focused on identifying potential bottlenecks in supply-chain logistics operations.
+
+- Exploratory Data Analysis.
+- Feature engineering and data preprocessing.
+- Analysis of operational and logistics indicators.
+- Predictive modelling for bottleneck identification.
+
+**Tech Stack:** Python, Pandas, NumPy, Machine Learning
+
+[View Repository](https://github.com/KEJANA/supply-chain-bottleneck-prediction)
 
 ---
 
-## 📊 GitHub Stats
+## 🤖 Machine Learning Portfolio
 
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=KEJANA&theme=github_dark" />
-</p>
+Developed multiple interactive Machine Learning applications covering different learning approaches and real-world prediction tasks.
 
-## 🔥 Contribution Graph
+**Supervised Learning**
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=KEJANA&theme=github-dark" />
-</p>
+- Wine Quality Classification
+- Diabetes Risk Prediction
+- Loan Approval Prediction
+- Cancer Prediction
+- Heart Disease Prediction
+- Air Quality Prediction
+- Coffee Sales Forecasting
+- SVM Classification Application
 
-## 💻 Top Languages Used
+**Unsupervised Learning**
 
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=KEJANA&theme=github_dark" />
-</p>
+- Customer Segmentation
+- Wine Clustering
+- Hierarchical Clustering
 
-## 🏆 Achievements
-🏅 Smart India Hackathon Participant  
-🚀 Built & Deployed 15+ Machine Learning Prediction Applications  
-🎯 Specialized in AI & Data Science Model Deployment  
+**Model Evaluation**
+
+- Cross-Validation-Based Prediction
+- Feature Selection-Based Prediction
+
+Built and deployed multiple interactive prediction applications using Streamlit.
 
 ---
 
-## 📫 Connect With Me
-🔗 LinkedIn: https://www.linkedin.com/in/kejana-v-b2624533b/  
-📧 Email: kejav82@gmail.com  
+## 📊 GitHub Statistics
+
+\<p align="center">   \<img src="[https://github-profile-summary-cards.vercel.app/api/cards/stats?username=KEJANA&theme=github_dark](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=KEJANA\&theme=github_dark)" width="48%"/>   \<img src="[https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=KEJANA&theme=github_dark](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=KEJANA\&theme=github_dark)" width="48%"/> \</p>
+
+## 🔥 Contribution Activity
+
+\<p align="center">   \<img src="[https://github-readme-activity-graph.vercel.app/graph?username=KEJANA&theme=github-dark](https://github-readme-activity-graph.vercel.app/graph?username=KEJANA\&theme=github-dark)" width="100%"/> \</p>
 
 ---
 
-<p align="center">
- ✨ Transforming Data into Intelligent AI Solutions ✨ 
-</p>
+## 🏆 Achievements & Experiences
+
+- 🏅 Smart India Hackathon Participant.
+- 💻 Completed CodeChef DSA Program.
+- 🚀 Developed multiple Machine Learning applications.
+- 🌍 Participated in the Global Immersion Programme at the University of Hull, UK.
+
+---
+
+## 📫 Let's Connect
+
+- 💼 LinkedIn: [Kejana V](https://www.linkedin.com/in/kejana-v-b2624533b/)
+- 🐙 GitHub: [KEJANA](https://github.com/KEJANA)
+- 📧 Email: [kejav82@gmail.com](mailto\:kejav82@gmail.com)
+
+---
+
+\<p align="center">
+&#x20; \<i>Building Today. Innovating Tomorrow. 🚀\</i>
+\</p>

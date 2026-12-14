@@ -104,9 +104,7 @@ Developed multiple interactive Machine Learning applications covering different 
 
 ## 🔥 Contribution Activity
 
-![Contribution Graph](https://github-readme-activity-graph.vercel.app/graph?username=KEJANA&theme=github-dark)
-
----
+![GitHub Activity Graph](https://gitshine.com/graph?username=KEJANA&theme=github-dark&hide_border=true)
 
 ## 🏆 Achievements & Experiences
 
